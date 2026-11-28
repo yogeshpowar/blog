@@ -1,0 +1,34 @@
+---
+layout: default
+---
+<div class="post-header">
+  <h1 class="post-title">{{ page.title }}</h1>
+  {% if page.description %}
+    <p class="post-desc">{{ page.description }}</p>
+  {% endif %}
+  <div class="post-meta">
+    {% if page.date %}
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+    {% endif %}
+    {% if page.tags %}
+      &nbsp;·&nbsp;
+      {% for tag in page.tags %}
+        <a class="tag" href="{{ '/tags' | relative_url }}#{{ tag }}">{{ tag }}</a>
+      {% endfor %}
+    {% endif %}
+  </div>
+</div>
+
+{{ content }}
+
+<div class="post-footer">
+  {% if page.tags %}
+    {% for tag in page.tags %}
+      <a class="tag" href="{{ '/tags' | relative_url }}#{{ tag }}">{{ tag }}</a>
+    {% endfor %}
+    <br>
+  {% endif %}
+  {% if page.date %}
+  Published on: {{ page.date | date: "%Y-%m-%d" }}
+  {% endif %}
+</div>

@@ -9,9 +9,6 @@
 {% feed_meta %}
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!--[if lt IE 9]>
-    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
     {% include head-custom.html %}
   </head>
   <body>
@@ -52,5 +49,19 @@
             using <a href="https://jekyllrb.com/">Jekyll</a> with the modified <a href="https://github.com/pages-themes/dinky">Dinky theme</a></small></p>
       </footer>
     </div>
+    {% if page.mermaid %}
+    <script type="module">
+      import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';
+      document.querySelectorAll('div.language-mermaid, pre > code.language-mermaid').forEach(function (el) {
+        var block = el.tagName === 'CODE' ? el.parentElement : el;
+        var div = document.createElement('div');
+        div.className = 'mermaid';
+        div.textContent = el.textContent;
+        block.replaceWith(div);
+      });
+      mermaid.initialize({ startOnLoad: false });
+      await mermaid.run();
+    </script>
+    {% endif %}
   </body>
 </html>
