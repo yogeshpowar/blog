@@ -381,3 +381,16 @@ ul.archive-list {
   h1 { font-size: 26px; }
   h2 { font-size: 21px; }
 }
+
+// Mermaid diagrams: on phones, keep a readable minimum width and let the
+// diagram scroll sideways instead of shrinking its labels to a few pixels.
+@media (max-width: 600px) {
+  .mermaid {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .mermaid svg {
+    min-width: 560px;
+  }
+}
