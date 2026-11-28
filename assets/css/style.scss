@@ -127,6 +127,8 @@ a.buttons {
 
 a.twitter { background: url(../images/icons8-twitter-50.png) no-repeat 0 center; background-size: 16px 16px; }
 a.feed    { background: url(../images/icons8-feed-64.png)    no-repeat 0 center; background-size: 16px 16px; }
+a.tags    { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0eeea' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z'/%3E%3Ccircle cx='7.5' cy='7.5' r='1.5'/%3E%3C/svg%3E") no-repeat 0 center; background-size: 16px 16px; }
+a.about   { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0eeea' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c0-4 3.6-7 8-7s8 3 8 7'/%3E%3C/svg%3E") no-repeat 0 center; background-size: 16px 16px; }
 a.home    { background: url(../images/icons8-home-24.png)    no-repeat 0 center; background-size: 16px 16px; }
 
 section {
@@ -393,4 +395,10 @@ ul.archive-list {
   .mermaid svg {
     min-width: 560px;
   }
+}
+
+// The desktop footer is pinned to the bottom of the window. In short windows
+// it would overlap the sidebar buttons, so hide it there.
+@media screen and (min-width: 1061px) and (max-height: 640px) {
+  footer { display: none; }
 }

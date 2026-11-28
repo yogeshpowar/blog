@@ -1,6 +1,3 @@
-* [About Me]({{ '/aboutMe' | relative_url }})
----
-
 # Blogs
 
 Grouped by Tags To view by chronological order click [here]({{ '/' | relative_url }})

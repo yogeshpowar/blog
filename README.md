@@ -1,7 +1,5 @@
 <a href="{{ '/aboutMe' | relative_url }}"><img class="profile-photo" src="{{ '/assets/images/yap.jpg' | relative_url }}" alt="LIFE"></a>
 
-* [About Me]({{ '/aboutMe' | relative_url }})
-
 # Blogs
 
 Latest posts first. Older posts are in the [archive](#archive) below, or browse them by [tags]({{ '/tags' | relative_url }}).
