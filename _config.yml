@@ -29,7 +29,6 @@ plugins:
 
 author:
   twitter: yogeshpowar
-  feed: https://yogeshpowar.github.io/blog/feed.xml
 
 feed:
   tag: true

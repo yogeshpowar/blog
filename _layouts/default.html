@@ -6,6 +6,7 @@
     <link rel="shortcut icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">
 
 {% seo %}
+{% feed_meta %}
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <!--[if lt IE 9]>
@@ -38,7 +39,7 @@
         {% endif %}
         <ul>
             <li><a class="buttons twitter" href="https://twitter.com/{{ site.author.twitter }}">Twitter Profile</a></li>
-            <li><a class="buttons feed" href="{{ site.author.feed }}">Feed Subscribe</a></li>
+            <li><a class="buttons feed" href="{{ '/feed.xml' | relative_url }}">Feed Subscribe</a></li>
         </ul>
       </header>
 
