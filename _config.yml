@@ -15,8 +15,8 @@ url: "https://yogeshpowar.github.io"
 timezone: Asia/Kolkata
 
 theme: jekyll-theme-dinky
-title: [श्री Yogesh Ashok Powar]
-description: [Personal Blogs]
+title: "श्री Yogesh Ashok Powar"
+description: "Personal Blogs"
 
 github:
     repository_url: https://yogeshpowar.github.io/blog
