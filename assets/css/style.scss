@@ -333,7 +333,7 @@ ul.archive-list {
   }
 
   time {
-    flex: 0 0 52px;
+    flex: 0 0 64px;
     font-size: 13px;
     color: $ink-soft;
     padding-top: 2px;
@@ -407,4 +407,11 @@ ul.archive-list {
 // one-line credit into a word per line. Keep them inline.
 @media print, screen and (max-width: 480px) {
   footer a { display: inline; }
+}
+
+// Post count inside each tag pill on the tags page.
+.tag-count {
+  opacity: 0.6;
+  font-size: 0.9em;
+  margin-left: 2px;
 }

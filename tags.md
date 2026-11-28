@@ -2,30 +2,26 @@
 
 Grouped by Tags To view by chronological order click [here]({{ '/' | relative_url }})
 
+{% assign tag_names = "" | split: "" %}
+{% for tag in site.tags %}{% assign tag_names = tag_names | push: tag[0] %}{% endfor %}
+{% assign tag_names = tag_names | sort_natural %}
+
 <p class="tag-cloud">
-{% for tag in site.tags %}
-<a class="tag" href="{{ '/tags' | relative_url }}#{{ tag[0] }}">{{ tag[0] }}</a>
+{% for name in tag_names %}
+<a class="tag" href="#{{ name }}">{{ name }} <span class="tag-count">{{ site.tags[name].size }}</span></a>
 {% endfor %}
 </p>
 
-{% for tag in site.tags %}
-  <h3 id="{{ tag[0] }}">{{ tag[0] }}</h3>
-  <ul class="post-list">
-    {% for post in tag[1] %}
-      <li>
-        <a class="post-list-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        <div class="post-list-meta">
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-          {% for t in post.tags %}
-            <a class="tag" href="{{ '/tags' | relative_url }}#{{ t }}">{{ t }}</a>
-          {% endfor %}
-        </div>
-        {% if post.description %}
-          <div class="post-list-desc">{{ post.description }}</div>
-        {% endif %}
-      </li>
-    {% endfor %}
-  </ul>
+{% for name in tag_names %}
+<h3 class="archive-year" id="{{ name }}">{{ name }}</h3>
+<ul class="archive-list">
+  {% for post in site.tags[name] %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+  {% endfor %}
+</ul>
 {% endfor %}
 
 ---

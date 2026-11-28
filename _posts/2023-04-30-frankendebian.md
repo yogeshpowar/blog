@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "FrankenDebian"
-tags:  debian gnu linux
+tags:  Debian gnu Linux
 description: Dont make a FrankenDebian
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "From One-Person Engine to Multi-Layered Machine"
-tags: startup growth
+tags: Startup growth
 description: A Strategic View of Engineering Growth
 ---
 

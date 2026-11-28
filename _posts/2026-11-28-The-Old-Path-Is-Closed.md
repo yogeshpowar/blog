@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "The Old Path Is Closed"
-tags: AI engineering students careers education
+tags: AI engineering students careers Education
 description: "TLDR. Typing speed, DSA drills, CRUD apps and one framework no longer get a fresher into this profession. AI does those cheaply. The new entry ticket is end-to-end thinking, real domain knowledge, and a working product with numbers to prove it. The same rule now applies to people already inside, at every level."
 image: /images/the-old-path-is-closed-cover.png
 ---

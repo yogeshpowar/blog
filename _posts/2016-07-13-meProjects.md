@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: Are BE/ME Projects for Sale?
-tags: Education 
+tags: Education
 dec: about market of grad or post-grad projects and solutions.
 ---
 
