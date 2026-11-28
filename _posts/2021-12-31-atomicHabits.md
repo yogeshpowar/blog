@@ -5,8 +5,6 @@ tags:  BookReview
 description: Book review
 ---
 
-# Atomic Habits
-
 The book provides easy ways of building good habits and breaking the bad ones.
 The author even claims that the ways are proven by backing each with
 some event from history. The author is not a scientist and doesn't propose any

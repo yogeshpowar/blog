@@ -5,8 +5,6 @@ tags: OpenSource FreeSoftware BookReview
 description: Book review on Roads and Bridges - Unseen Labor behind our public digital infrastructure
 ---
 
-# Review: Roads And Bridges by Nadia Eghbal
-
 * Download this 145 pages book from
   [here](https://www.fordfoundation.org/work/learning/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/)
   for free.

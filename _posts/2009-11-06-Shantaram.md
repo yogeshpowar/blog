@@ -5,8 +5,6 @@ tags: BookReview
 description: On Shantaram book
 ---
 
-# Shantaram
-
 I have been reading this book, "Shantaram, by Gregory David Robers", since last
 two years. Its not that I can't read fast, but I would love to enjoy the book
 for a long time. It is literary a masterpiece.

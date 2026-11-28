@@ -5,8 +5,6 @@ tags: Bullet
 description: The common Bullet Breakdowns and fixing them.
 ---
 
-# Bullet Breakdowns
-
 ![Make of a Gun ...](https://raw.githubusercontent.com/yogeshpowar/blog/main/images/bullet.jpg)
 
 _There were never any issues with my Bullet 350 STD,

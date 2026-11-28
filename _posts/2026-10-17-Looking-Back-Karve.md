@@ -5,8 +5,6 @@ tags: Personalities BookReview Pune
 description: A must-read for anyone who has lived in Pune or its surroundings.
 ---
 
-# Looking Back
-
 **A must-read for anyone who has lived in Pune or its surroundings.**
 
 *Looking Back* is the autobiography of [Maharshi Dhondo Keshav

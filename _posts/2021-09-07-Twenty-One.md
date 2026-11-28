@@ -6,8 +6,6 @@ description: Significance of Number 21
 ---
 
 
-# Number 21: Twenty One: XXI
-
 <img
 style="margin: 0pt 0pt 10px 10px; float: right; cursor: pointer;"
 src="http://1.bp.blogspot.com/_hiiwYtuYGgs/Rs5t4xUBQKI/AAAAAAAAAEs/lxyGpIE4jVk/s200/5021.jpg"

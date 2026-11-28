@@ -5,8 +5,6 @@ tags: BookReview
 description: By Morgan Housel
 ---
 
-# Psychology of Money
-
 The author has put forward 20 key features of the psychology of money and each
 is backed by a reference from the history and a story around it. Unlike many
 money management this book has no mathematical references.

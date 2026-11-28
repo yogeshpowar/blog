@@ -5,8 +5,6 @@ tags: GNU/Linux OS
 description: Notes on recovering Ubuntu using Archlinux
 ---
 
-# Archlinux to save good old Ubuntu
-
 I had an old machine (Intel P4 processor, Intel D845GBV motherboard) which was
 not under use for a long time. When I assembled all the parts together to find
 machine doesn't boot. It's RAM was gone. Had to buy a new DDR-I type 512 MB but

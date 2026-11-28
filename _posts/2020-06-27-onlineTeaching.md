@@ -5,8 +5,6 @@ tags: Education
 description: Are Schools ready for online teaching? Why are they even looking beyond Diksha (digital infrastructure for school education)?
 ---
 
-# Online Teaching for Indian Schools
-
 Many (old) schools are troubling to adjust with this forced digitization of
 education due to covid pandemic. Answers to everything can not be a WhatsApp
 group or zoom calls.

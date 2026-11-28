@@ -6,8 +6,6 @@ version: 1.0.0
 description: A guided path into the Integral Yoga of Sri Aurobindo and The Mother - for the sadhak who wants a thread to hold, not a pile of information.
 ---
 
-# The Divine Transfiguration
-
 > *"Man is a transitional being; he is not final."*
 > — **Sri Aurobindo** (*The Hour of God*)
 

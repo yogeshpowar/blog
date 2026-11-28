@@ -5,8 +5,6 @@ tags:  Linux Wireless Debian
 description: About configuring WiFi on Debian GNU Linux
 ---
 
-# Systemd, wifi and Debian
-
 [systemd](https://systemd.io/) gets the control from the Linux kernel on boot
 for managing services on the GNU/Linux system.
 

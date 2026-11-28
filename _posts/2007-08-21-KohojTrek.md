@@ -5,8 +5,6 @@ tags: Trek
 description: A trek that I organized for IITB CSE department
 ---
 
-# Kohoj Fort Trek
-
 <img style="margin: 0pt 10px 10px 0pt; float: left; cursor: pointer; width:
 138px; height: 102px;"
 src="http://4.bp.blogspot.com/_hiiwYtuYGgs/RssVVRUBQFI/AAAAAAAAAEE/aYtcdadF-iI/s320/IMG_0343.JPG"

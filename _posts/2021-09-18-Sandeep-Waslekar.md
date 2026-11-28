@@ -5,8 +5,6 @@ tags:  Personalities BookReview
 description: Sandeep Waslekar and his book Ek Dishecha Shodh
 ---
 
-# Sandeep Waslekar
-
 Recently my father-in-law gave me a Marathi book titled [Ek Dishecha
 Shodh](https://www.goodreads.com/book/show/17405081-eka-dishecha-shodh) by
 [Sandeep Waslekar](https://en.wikipedia.org/wiki/Sundeep_Waslekar). Inspiring

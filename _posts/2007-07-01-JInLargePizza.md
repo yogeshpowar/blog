@@ -5,8 +5,6 @@ tags:  IITB Random
 description: IIT hostel days pizza party.
 ---
 
-# J in a large Pizza
-
 This story is about a graph G of four points; J, H, Y, and A.
 
 One day all the points of graph G got fed up with the kind of food they get in

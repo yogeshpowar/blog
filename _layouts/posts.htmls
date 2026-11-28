@@ -71,7 +71,7 @@
               <br>
             {% endif %}
             {% if page.date %}
-            Updated on: {{ page.date | date: "%Y-%m-%d" }}
+            Published on: {{ page.date | date: "%Y-%m-%d" }}
             {% endif %}
           </div>
       </section>

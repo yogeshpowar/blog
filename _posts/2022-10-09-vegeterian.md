@@ -5,8 +5,6 @@ tags:  Vegetarian Diet
 description: Switch to Vegetarian Diet for sustainable planet.
 ---
 
-# Becoming a Vegetarian
-
 I ran Hyderabad Marathon in 2019's august end and was hospitalized for dengue in the
 first week of September. Doctor advised me to turn vegetarian for a month before
 I get fully recovered.

@@ -5,8 +5,6 @@ tags: Bullet Travel
 description: Pune-Shreevardhan Bike trip
 ---
 
-# Pune Shreevardhan Pune
-
 Changed the faulty speedometer cable, oiled clutch & brake cables, checked
 engine oil and tightened some loose screws of my Bullet by myself. Now I am
 ready for yet another thumping trip for two days to Shreevardhan.

@@ -5,8 +5,6 @@ tags: Education
 dec: about market of grad or post-grad projects and solutions.
 ---
 
-# Are BE/ME Projects for Sale?
-
 I have been going to some engineering colleges in Pune (India) as an external
 examiner for Bachelor of Engineering (BE) and/or Master of Engineering (ME)
 projects. So far the experience is good. Students are serious and most of them

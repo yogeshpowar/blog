@@ -5,8 +5,6 @@ tags: Random Commute
 description: On some random bike accident and local goons.
 ---
 
-# Extortion
-
 Yesterday's Da Vinci code movie helped me cherish my memory of the book that I read years before. Their attempt of covering 300 pages of the book in just 3 hours was worth appreciating. Movie finished at 1:15 am and I was in bed at 1:30 am. That means it took just 15 minutes to cover the distance from E-square to Vadgaon-budruk. After all, I am proud of my driving skill. Driving is not easy one has to know all the rules, on and off the paper; i.e., the car will take the turn only if it has given an appropriate indicator. But do all drivers follow the rules?
 In spite of going to bed late yesterday, I was ready to go to work today at 9am. But dad wanted me to go to the Bank at Kothrud where it took 40 mins to finish up the given work. So now the new task is to reach the company before 10am. Even though I knew that the shortest path does not always yield the quickest path; I chose Paud road to reach highways; then to enter into Pashan and then to AirTight at aundh through AbhimanShree society.
 
