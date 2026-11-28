@@ -1,4 +1,4 @@
-<a href="{{ '/aboutMe' | relative_url }}"><img class="profile-photo" src="{{ '/assets/images/yap.jpg' | relative_url }}" alt="LIFE"></a>
+<a href="{{ '/aboutMe' | relative_url }}"><img class="profile-photo" src="{{ '/assets/images/yap.jpg' | relative_url }}" alt="Life Divine"></a>
 
 # Blogs
 
