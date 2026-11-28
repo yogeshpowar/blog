@@ -9,8 +9,8 @@
   
 ### Orowealth: 2016-2022
 * CTO & Co-founder at [orowealth.com](https://www.orowealth.com)
-* Aquired by Incred.
-* Fintech, Wealth Managment
+* Acquired by Incred.
+* Fintech, Wealth Management
 * Bringing Smarter investing for everyone
 
 ### Marvell Semiconductors: 2008-2015
@@ -22,7 +22,7 @@
   software solutions.
 * Contributed to Open Source Linux Wireless drivers (Mwl8k and Mwifiex) and
   applications (Hostapd and iw)
-* Part of the Software R&D team which manged major customers from USA, Europe,
+* Part of the Software R&D team which managed major customers from USA, Europe,
   China to India.
 
 ## Education
@@ -62,7 +62,7 @@
 * Bike Riding
   * RE Standard 350: Iron cast
   * 2007 make (Old model)
-  * Leh-Ladhakh, Kokan, Goa trips
+  * Leh-Ladakh, Kokan, Goa trips
 
 ---
 Updated on Aug 26, 2021
