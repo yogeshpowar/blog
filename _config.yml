@@ -32,3 +32,10 @@ author:
 
 feed:
   tag: true
+
+# Share image for any page that does not set its own `image:`.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/share-default.jpg
