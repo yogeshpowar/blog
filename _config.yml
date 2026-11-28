@@ -16,7 +16,7 @@ timezone: Asia/Kolkata
 
 theme: jekyll-theme-dinky
 title: "श्री Yogesh Ashok Powar"
-description: "Personal Blogs"
+description: "Running, free software, education, community and AI engineering"
 
 github:
     is_project_page: false
