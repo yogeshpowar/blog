@@ -59,7 +59,7 @@ Someone still has to:
 - run it in production and own it when it breaks.
 
 AI does not remove this work. It makes it the **main** work. I wrote about
-this split in [Human Map, Agent Hands](/human-map-agent-hands/): humans hold
+this split in [Human Map, Agent Hands](/blog/human-map-agent-hands/): humans hold
 the map, agents do the hands-on work. The new entry path is to become someone
 who can hold the map early.
 
@@ -102,7 +102,7 @@ You no longer need them to **produce** code. You need them to **judge** code:
 to spot the quadratic loop the agent wrote, the missing index, the race
 condition, the retry that will double-charge a customer. If you cannot judge
 the output, you cannot be trusted with the tool. I covered this in more depth
-in [Dont Fear AI, Learn to Engineer With It]({% post_url 2026-09-20-Dont-Fear-AI-Learn-To-Engineer-With-It %}).
+in [Dont Fear AI, Learn to Engineer With It](/blog/2026/09/20/Dont-Fear-AI-Learn-To-Engineer-With-It.html).
 
 ### 4. Build one real thing, run it, and measure it
 
