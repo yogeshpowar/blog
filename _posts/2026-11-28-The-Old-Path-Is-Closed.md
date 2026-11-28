@@ -3,7 +3,10 @@ layout: posts
 title: "The Old Path Is Closed"
 tags: AI engineering students careers education
 desc: "TLDR. Typing speed, DSA drills, CRUD apps and one framework no longer get a fresher into this profession. AI does those cheaply. The new entry ticket is end-to-end thinking, real domain knowledge, and a working product with numbers to prove it. The same rule now applies to people already inside, at every level."
+image: /images/the-old-path-is-closed-cover.png
 ---
+
+![A paved road that ends at a chasm, with broken stones falling in, while a footpath branches off and crosses on a small self-built bridge to a working building with lit windows and rising bars on the far side]({{ '/images/the-old-path-is-closed-cover.png' | relative_url }})
 
 > The path your seniors walked into this profession - learn to type code,
 > grind DSA, build CRUD apps, master one framework - is closing. Not because
