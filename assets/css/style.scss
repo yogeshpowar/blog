@@ -402,3 +402,9 @@ ul.archive-list {
 @media screen and (min-width: 1061px) and (max-height: 640px) {
   footer { display: none; }
 }
+
+// Dinky makes footer links block-level on small screens, which breaks the
+// one-line credit into a word per line. Keep them inline.
+@media print, screen and (max-width: 480px) {
+  footer a { display: inline; }
+}
