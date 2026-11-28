@@ -65,5 +65,9 @@
       await mermaid.run();
     </script>
     {% endif %}
+    {% if jekyll.environment == "production" %}
+    <!-- GoatCounter: cookieless page-view analytics, live site only. -->
+    <script data-goatcounter="https://yogeshpowar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    {% endif %}
   </body>
 </html>
