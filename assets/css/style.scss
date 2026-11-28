@@ -311,6 +311,33 @@ ul.post-list {
   }
 }
 
+// Home page archive: compact, one line per post, grouped by year.
+h3.archive-year {
+  margin: 24px 0 6px;
+  font-size: 17px;
+}
+
+ul.archive-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px;
+
+  > li {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    padding: 3px 0;
+    line-height: 1.5;
+  }
+
+  time {
+    flex: 0 0 52px;
+    font-size: 13px;
+    color: $ink-soft;
+    padding-top: 2px;
+  }
+}
+
 .tag-cloud {
   padding: 14px 0 6px;
 }

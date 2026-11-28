@@ -4,10 +4,11 @@
 
 # Blogs
 
-Arranged in chronological order. To view by tags click [here]({{ site.github.repository_url }}/tags)
+Latest posts first. Older posts are in the [archive](#archive) below, or browse them by [tags]({{ site.github.repository_url }}/tags).
 
+{% assign recent_count = 10 %}
 <ul class="post-list">
-  {% for post in site.posts %}
+  {% for post in site.posts limit: recent_count %}
     <li>
       <a class="post-list-title" href="{{ site.github.repository_url }}{{ post.url }}">{{ post.title }}</a>
       <div class="post-list-meta">
@@ -22,6 +23,22 @@ Arranged in chronological order. To view by tags click [here]({{ site.github.rep
     </li>
   {% endfor %}
 </ul>
+
+<h2 id="archive">Archive</h2>
+
+{% assign older_posts = site.posts | slice: recent_count, site.posts.size %}
+{% assign posts_by_year = older_posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in posts_by_year %}
+<h3 class="archive-year">{{ year.name }}</h3>
+<ul class="archive-list">
+  {% for post in year.items %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d" }}</time>
+      <a href="{{ site.github.repository_url }}{{ post.url }}">{{ post.title }}</a>
+    </li>
+  {% endfor %}
+</ul>
+{% endfor %}
 
 ---
 
