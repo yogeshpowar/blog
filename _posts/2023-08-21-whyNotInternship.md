@@ -2,7 +2,7 @@
 layout: posts
 title: "Projects than internship"
 tags: engineering projects
-desc: Why Final Year Projects Matter More Than Internships in Engineering
+description: Why Final Year Projects Matter More Than Internships in Engineering
 ---
 
 In the world of engineering studies, there's a debate about whether internships

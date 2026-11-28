@@ -2,7 +2,7 @@
 layout: posts
 title: "Extortion"
 tags: Random Commute
-desc: On some random bike accident and local goons.
+description: On some random bike accident and local goons.
 ---
 
 # Extortion

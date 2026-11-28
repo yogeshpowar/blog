@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "9. The Costs Nobody Budgets For"
-desc: "Human Map, Agent Hands · Chapter 9 of 11"
+description: "Human Map, Agent Hands · Chapter 9 of 11"
 book: human-map-agent-hands
 book_home: /human-map-agent-hands/
 chapter: 9

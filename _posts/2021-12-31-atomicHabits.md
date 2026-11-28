@@ -2,7 +2,7 @@
 layout: posts
 title: "Atomic Habits by James Clear"
 tags:  BookReview
-desc: Book review
+description: Book review
 ---
 
 # Atomic Habits

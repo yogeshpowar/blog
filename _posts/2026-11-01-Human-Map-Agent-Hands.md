@@ -2,7 +2,7 @@
 layout: posts
 title: "Human Map, Agent Hands"
 tags: AI agents engineering fintech SDLC
-desc: "TLDR. Agents make building fast and failure cheap in time. Running a platform under strict rules, maintaining it, and finding customers stay expensive. Let humans hold the map, let agents do the hands-on work, set autonomy by what a failure costs, and remember that the most valuable decision is often what not to build."
+description: "TLDR. Agents make building fast and failure cheap in time. Running a platform under strict rules, maintaining it, and finding customers stay expensive. Let humans hold the map, let agents do the hands-on work, set autonomy by what a failure costs, and remember that the most valuable decision is often what not to build."
 permalink: /human-map-agent-hands/
 image: /images/human-map-agent-hands-cover.jpg
 ---

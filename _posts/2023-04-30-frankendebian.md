@@ -2,7 +2,7 @@
 layout: posts
 title: "FrankenDebian"
 tags:  debian gnu linux
-desc: Dont make a FrankenDebian
+description: Dont make a FrankenDebian
 ---
 
 Recently came to know about a project called as [Prav](https://prav.app/) who

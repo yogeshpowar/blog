@@ -23,8 +23,8 @@ Grouped by Tags To view by chronological order click [here]({{ site.github.repos
             <a class="tag" href="tags#{{ t }}">{{ t }}</a>
           {% endfor %}
         </div>
-        {% if post.desc %}
-          <div class="post-list-desc">{{ post.desc }}</div>
+        {% if post.description %}
+          <div class="post-list-desc">{{ post.description }}</div>
         {% endif %}
       </li>
     {% endfor %}

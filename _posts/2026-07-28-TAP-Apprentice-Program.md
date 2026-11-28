@@ -2,7 +2,7 @@
 layout: posts
 title: "Role of technology in education shaping the future of Bharat"
 tags: education technology talk
-desc: Talk I delivered at The Apprentice Program
+description: Talk I delivered at The Apprentice Program
 ---
 
 * Venue: Pune/Yashada

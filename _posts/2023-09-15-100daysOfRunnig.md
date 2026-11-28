@@ -2,7 +2,7 @@
 layout: posts
 title: "100 days of running"
 tags: barefoot running 100days
-desc: 100 days of barefoot running
+description: 100 days of barefoot running
 ---
 
 ### What?

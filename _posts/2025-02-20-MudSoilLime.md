@@ -2,7 +2,7 @@
 layout: posts
 title: "Mud, Soil & Lime"
 tags: Construction Building Soil Lime
-desc: Construction using sustainable & eco-friendly ways
+description: Construction using sustainable & eco-friendly ways
 ---
 Traditional construction techniques have stood the test of time, offering
 durability, climate adaptability, and sustainability. Many ancient 

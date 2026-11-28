@@ -2,7 +2,7 @@
 layout: posts
 title: "Microservice Hell"
 tags:  Tech
-desc: When Good Intentions Go Bad 
+description: When Good Intentions Go Bad 
 ---
 
 I was reviewing the code for a new product the other day,  a fresh module built by a new developer who had just joined our team. That’s when I first saw it.

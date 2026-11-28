@@ -2,7 +2,7 @@
 layout: posts
 title: "Eisenhower Matrix"
 tags:  Prioritization
-desc: Urgent and Importantance Matrix
+description: Urgent and Importantance Matrix
 ---
 <a href="/blog/assets/images/EisenhowerMatrix.png"> <img src="/blog/assets/images/EisenhowerMatrix.png" height="500"></a>
 

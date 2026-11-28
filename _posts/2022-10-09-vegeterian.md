@@ -2,7 +2,7 @@
 layout: posts
 title: "Becoming a Vegetarian"
 tags:  Vegetarian Diet
-desc: Switch to Vegetarian Diet for sustainable planet.
+description: Switch to Vegetarian Diet for sustainable planet.
 ---
 
 # Becoming a Vegetarian

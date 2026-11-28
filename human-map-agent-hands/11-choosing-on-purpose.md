@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "11. Choosing on Purpose"
-desc: "Human Map, Agent Hands · Chapter 11 of 11"
+description: "Human Map, Agent Hands · Chapter 11 of 11"
 book: human-map-agent-hands
 book_home: /human-map-agent-hands/
 chapter: 11

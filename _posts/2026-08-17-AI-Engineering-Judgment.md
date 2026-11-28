@@ -2,7 +2,7 @@
 layout: posts
 title: "AI made coding cheap. Engineering judgment is what is left."
 tags: AI engineering software
-desc: TLDR. AI has made implementation cheap. It has not made software cheap to run, secure, or own.
+description: TLDR. AI has made implementation cheap. It has not made software cheap to run, secure, or own.
 ---
 
 > AI has made implementation cheap. It has not made software cheap to run,

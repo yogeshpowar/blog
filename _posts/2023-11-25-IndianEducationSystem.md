@@ -2,7 +2,7 @@
 layout: posts
 title: "Revamping India's Education System"
 tags: India Schools Education
-desc: Addressing Key Concerns from the Ground Up
+description: Addressing Key Concerns from the Ground Up
 ---
 
 The Indian education system, once considered a beacon of knowledge and

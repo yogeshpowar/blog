@@ -2,7 +2,7 @@
 layout: posts
 title: "Barefoot TMM FM"
 tags: Marathon Barefoot Running
-desc: Running a Full Marathon barefoot
+description: Running a Full Marathon barefoot
 ---
 
 Yesterday's TMM was special to me—not because it gave me another PB or faster

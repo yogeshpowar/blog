@@ -2,7 +2,7 @@
 layout: posts
 title: "Redefining Work for Tech World"
 tags: Tech Startup
-desc: Beyond Meeting Expectations to Finding Fulfillment
+description: Beyond Meeting Expectations to Finding Fulfillment
 ---
 
 Work is more than a trade of time for approval. It's an opportunity for personal

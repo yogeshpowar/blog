@@ -2,7 +2,7 @@
 layout: posts
 title: "Learn to learn"
 tags: Education Sri Swami
-desc: Core education philosophy
+description: Core education philosophy
 ---
 
 These great thinkers have set the main philosophy of education straight.

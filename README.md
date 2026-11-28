@@ -16,8 +16,8 @@ Arranged in chronological order. To view by tags click [here]({{ site.github.rep
           <a class="tag" href="tags#{{ tag }}">{{ tag }}</a>
         {% endfor %}
       </div>
-      {% if post.desc %}
-        <div class="post-list-desc">{{ post.desc }}</div>
+      {% if post.description %}
+        <div class="post-list-desc">{{ post.description }}</div>
       {% endif %}
     </li>
   {% endfor %}

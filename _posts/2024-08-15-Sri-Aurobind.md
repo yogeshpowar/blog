@@ -2,7 +2,7 @@
 layout: posts
 title: "Sri Aurobindo"
 tags: Sri Aurobindo
-desc: Sri Aurobindo
+description: Sri Aurobindo
 ---
 
 We were fortunate to attend and complete the [Yoga Instructor’s

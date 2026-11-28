@@ -3,7 +3,7 @@
 layout: posts
 title: "Decentralization"
 tags: Decentralization
-desc: Why decentralization is the need of the hour
+description: Why decentralization is the need of the hour
 
 ---
 

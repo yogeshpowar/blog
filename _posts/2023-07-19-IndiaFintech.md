@@ -2,7 +2,7 @@
 layout: posts
 title: "India Fintech Open Source Stack"
 tags: Fintech India Open Source
-desc: Why Indian Fintech Industry need a open source stack
+description: Why Indian Fintech Industry need a open source stack
 ---
 When we started Orowealth, I remember that we used to collect wet
 signatures for mutual fund KYC. There were human runners who would go door-to-door to

@@ -2,7 +2,7 @@
 layout: posts
 title: "Food And Health"
 tags: Food Health
-desc: Simple life hacks for better food and health
+description: Simple life hacks for better food and health
 ---
 
 # Food and Health 101

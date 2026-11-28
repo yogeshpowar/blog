@@ -1,7 +1,7 @@
 ---
 layout: chapter
 title: "7. Regulation and the Audit Trail"
-desc: "Human Map, Agent Hands · Chapter 7 of 11"
+description: "Human Map, Agent Hands · Chapter 7 of 11"
 book: human-map-agent-hands
 book_home: /human-map-agent-hands/
 chapter: 7

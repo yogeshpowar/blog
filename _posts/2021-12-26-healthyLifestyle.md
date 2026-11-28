@@ -2,7 +2,7 @@
 layout: posts
 title: "Healthy Lifestyle - Level 1"
 tags: Food Health Lifestyle Running Fasting
-desc: One month lifestype upgrade plan
+description: One month lifestype upgrade plan
 ---
 
 Next year at the doorstep and following a single table summarizes learnings of

@@ -2,7 +2,7 @@
 layout: posts
 title: "Redefining Education: Embracing Nature, Public Spaces, and Historic Sites"
 tags: India Schools Education
-desc: Redefining the Classroom and more
+description: Redefining the Classroom and more
 ---
 
 This work is part of revamping India's education system series. This is part-II.

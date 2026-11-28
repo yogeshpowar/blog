@@ -2,7 +2,7 @@
 layout: posts
 title: Dont Fear AI, Learn to Engineer With It
 tags: AI engineering students education
-desc: TLDR. AI will not do the learning for you. Use it to think faster and build more, not to skip understanding.
+description: TLDR. AI will not do the learning for you. Use it to think faster and build more, not to skip understanding.
 ---
 
 > If you are a student in Computer Science, IT or Engineering, don't let fear

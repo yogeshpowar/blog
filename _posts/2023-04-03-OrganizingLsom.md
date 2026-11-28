@@ -2,7 +2,7 @@
 layout: posts
 title: "Organizing LSoM"
 tags:  Community Running LSoM
-desc: Learnings from organizing a LSoM Run
+description: Learnings from organizing a LSoM Run
 ---
 
 LSoMs are runs organized on the last Sunday of every month. Different running

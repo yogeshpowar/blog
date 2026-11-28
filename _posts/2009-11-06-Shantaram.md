@@ -2,7 +2,7 @@
 layout: posts
 title: Shantaram
 tags: BookReview
-desc: On Shantaram book
+description: On Shantaram book
 ---
 
 # Shantaram

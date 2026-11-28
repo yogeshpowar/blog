@@ -2,7 +2,7 @@
 layout: posts
 title: Bluetooth on Debian
 tags: GNU/Linux Bluetooth
-desc: Running Bluetooth on Debian CLI
+description: Running Bluetooth on Debian CLI
 ---
 
 ### Installation

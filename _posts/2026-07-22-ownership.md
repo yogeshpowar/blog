@@ -2,7 +2,7 @@
 layout: posts
 title: "From Character to Ownership"
 tags: startup growth
-desc: A foundation that builds impact
+description: A foundation that builds impact
 ---
 
 

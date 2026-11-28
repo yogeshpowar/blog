@@ -3,7 +3,7 @@ layout: posts
 title: "The Divine Transfiguration: The Integral Path of Sri Aurobindo and The Mother"
 tags: Sri Aurobindo Yoga
 version: 1.0.0
-desc: A guided path into the Integral Yoga of Sri Aurobindo and The Mother - for the sadhak who wants a thread to hold, not a pile of information.
+description: A guided path into the Integral Yoga of Sri Aurobindo and The Mother - for the sadhak who wants a thread to hold, not a pile of information.
 ---
 
 # The Divine Transfiguration

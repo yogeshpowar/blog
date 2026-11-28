@@ -2,7 +2,7 @@
 layout: posts
 title: "Who is responsible for the partition of India"
 tags: India
-desc: The Partition of India and forces working against it
+description: The Partition of India and forces working against it
 ---
 
 Pre-requisite - listend to [this](https://youtu.be/MEq4dtWHik0?feature=shared)

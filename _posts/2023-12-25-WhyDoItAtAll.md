@@ -2,7 +2,7 @@
 layout: posts
 title: "The Do It Yourself Dilemma: "
 tags: Life Balance DIY
-desc: Balancing Immediate Needs and Long-Term Goals
+description: Balancing Immediate Needs and Long-Term Goals
 ---
 
 Assuming adequate resources,

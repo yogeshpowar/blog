@@ -2,7 +2,7 @@
 layout: posts
 title: Psychology of Money
 tags: BookReview
-desc: By Morgan Housel
+description: By Morgan Housel
 ---
 
 # Psychology of Money

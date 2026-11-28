@@ -2,7 +2,7 @@
 layout: posts
 title: A Prompt Writes Code, a Process Ships It
 tags: Agentic AI SDLC agents engineering
-desc: TLDR. One prompt can generate a working app. Production needs more - guardrails, gates, humans who approve, and a record of every agent's work that you can watch live and audit later. That is what an agentic SDLC gives you.
+description: TLDR. One prompt can generate a working app. Production needs more - guardrails, gates, humans who approve, and a record of every agent's work that you can watch live and audit later. That is what an agentic SDLC gives you.
 ---
 
 > A single prompt can give you a signup and login app in minutes. It will

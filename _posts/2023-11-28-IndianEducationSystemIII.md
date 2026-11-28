@@ -2,7 +2,7 @@
 layout: posts
 title: "Redefining Education: Empowering Non-Government Schools"
 tags: India Schools Education
-desc:  Along with the Role of passionate teachers and vigilant Parents
+description:  Along with the Role of passionate teachers and vigilant Parents
 ---
 
 This work is part of revamping India's education system series. This is part-III

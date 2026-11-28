@@ -2,7 +2,7 @@
 layout: posts
 title: "Distributed model for Marathons"
 tags: Marathon Running Distributed Long-term
-desc: Growing the running community
+description: Growing the running community
 ---
 
 Following are some suggestions that we proposed in a brain storming session

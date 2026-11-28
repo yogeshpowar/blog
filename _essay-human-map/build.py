@@ -79,7 +79,7 @@ for idx, (slug, title, has_diagram, body) in enumerate(chapters, 1):
         "---",
         "layout: chapter",
         f'title: "{title}"',
-        f'desc: "{TITLE} · Chapter {idx} of {n}"',
+        f'description: "{TITLE} · Chapter {idx} of {n}"',
         f"book: {BOOK}",
         f"book_home: {HOME}",
         f"chapter: {idx}",
@@ -100,7 +100,7 @@ cover = f"""---
 layout: posts
 title: "{TITLE}"
 tags: AI agents engineering fintech SDLC
-desc: "{TLDR}"
+description: "{TLDR}"
 permalink: {HOME}
 image: {COVER}
 ---
