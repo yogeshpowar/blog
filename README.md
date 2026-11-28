@@ -1,20 +1,20 @@
-<a href="aboutMe"><img class="profile-photo" src="assets/images/yap.jpg" alt="LIFE"></a>
+<a href="{{ '/aboutMe' | relative_url }}"><img class="profile-photo" src="{{ '/assets/images/yap.jpg' | relative_url }}" alt="LIFE"></a>
 
-* [About Me](aboutMe)
+* [About Me]({{ '/aboutMe' | relative_url }})
 
 # Blogs
 
-Latest posts first. Older posts are in the [archive](#archive) below, or browse them by [tags]({{ site.github.repository_url }}/tags).
+Latest posts first. Older posts are in the [archive](#archive) below, or browse them by [tags]({{ '/tags' | relative_url }}).
 
 {% assign recent_count = 10 %}
 <ul class="post-list">
   {% for post in site.posts limit: recent_count %}
     <li>
-      <a class="post-list-title" href="{{ site.github.repository_url }}{{ post.url }}">{{ post.title }}</a>
+      <a class="post-list-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
       <div class="post-list-meta">
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
         {% for tag in post.tags %}
-          <a class="tag" href="tags#{{ tag }}">{{ tag }}</a>
+          <a class="tag" href="{{ '/tags' | relative_url }}#{{ tag }}">{{ tag }}</a>
         {% endfor %}
       </div>
       {% if post.description %}
@@ -34,7 +34,7 @@ Latest posts first. Older posts are in the [archive](#archive) below, or browse 
   {% for post in year.items %}
     <li>
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d" }}</time>
-      <a href="{{ site.github.repository_url }}{{ post.url }}">{{ post.title }}</a>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
     </li>
   {% endfor %}
 </ul>

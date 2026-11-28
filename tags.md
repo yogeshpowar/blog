@@ -1,13 +1,13 @@
-* [About Me](aboutMe)
+* [About Me]({{ '/aboutMe' | relative_url }})
 ---
 
 # Blogs
 
-Grouped by Tags To view by chronological order click [here]({{ site.github.repository_url }})
+Grouped by Tags To view by chronological order click [here]({{ '/' | relative_url }})
 
 <p class="tag-cloud">
 {% for tag in site.tags %}
-<a class="tag" href="{{ site.github.repository_url }}/tags#{{ tag[0] }}">{{ tag[0] }}</a>
+<a class="tag" href="{{ '/tags' | relative_url }}#{{ tag[0] }}">{{ tag[0] }}</a>
 {% endfor %}
 </p>
 
@@ -16,11 +16,11 @@ Grouped by Tags To view by chronological order click [here]({{ site.github.repos
   <ul class="post-list">
     {% for post in tag[1] %}
       <li>
-        <a class="post-list-title" href="{{ site.github.repository_url }}{{ post.url }}">{{ post.title }}</a>
+        <a class="post-list-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
         <div class="post-list-meta">
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
           {% for t in post.tags %}
-            <a class="tag" href="tags#{{ t }}">{{ t }}</a>
+            <a class="tag" href="{{ '/tags' | relative_url }}#{{ t }}">{{ t }}</a>
           {% endfor %}
         </div>
         {% if post.description %}

@@ -19,7 +19,6 @@ title: "श्री Yogesh Ashok Powar"
 description: "Personal Blogs"
 
 github:
-    repository_url: https://yogeshpowar.github.io/blog
     is_project_page: false
 
 remote_theme: pages-themes/dinky@v0.2.0
