@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Who is responsible for the partition of India"
-tags: India
+tags: Bharat
 description: The Partition of India and forces working against it
 ---
 

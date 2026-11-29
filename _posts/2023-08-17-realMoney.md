@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Coupon v/s real v/s digital money"
-tags: India
+tags: Bharat
 description: Let your kids have their hands on the real physical money.
 ---
 

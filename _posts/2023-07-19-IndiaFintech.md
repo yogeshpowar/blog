@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "India Fintech Open Source Stack"
-tags: Fintech India
+tags: Fintech Bharat
 description: Why Indian Fintech Industry need a open source stack
 ---
 When we started Orowealth, I remember that we used to collect wet

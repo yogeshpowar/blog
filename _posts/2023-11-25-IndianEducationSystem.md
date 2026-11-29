@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Revamping India's Education System"
-tags: India Education
+tags: Bharat Education
 description: Addressing Key Concerns from the Ground Up
 ---
 

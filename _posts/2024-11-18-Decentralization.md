@@ -2,7 +2,7 @@
 
 layout: posts
 title: "Decentralization"
-tags: India
+tags: Bharat
 description: Why decentralization is the need of the hour
 
 ---
