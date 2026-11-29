@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: Superintelligence Wont Be a Titan, It Will Be a Civilization
-tags: AI agents engineering superintelligence
+tags: AI Engineering
 description: TLDR. The next leap in AI will look less like one giant brain and more like a well-run city of specialised agents that check each other.
 ---
 

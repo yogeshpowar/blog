@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Looking Back - The Autobiography of Maharshi Dhondo Keshav Karve"
-tags: Personalities BookReview Pune
+tags: Personalities BookReview
 description: A must-read for anyone who has lived in Pune or its surroundings.
 ---
 

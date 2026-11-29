@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Becoming a Vegetarian"
-tags:  Vegetarian Diet
+tags: Health
 description: Switch to Vegetarian Diet for sustainable planet.
 ---
 

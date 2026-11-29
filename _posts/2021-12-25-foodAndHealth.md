@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Food And Health"
-tags: Food Health
+tags: Health
 description: Simple life hacks for better food and health
 ---
 

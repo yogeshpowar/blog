@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "100 days of running"
-tags: Barefoot Running 100days
+tags: Running
 description: 100 days of barefoot running
 ---
 

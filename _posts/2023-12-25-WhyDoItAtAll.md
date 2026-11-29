@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "The Do It Yourself Dilemma: "
-tags: Life Balance DIY
+tags: Random
 description: Balancing Immediate Needs and Long-Term Goals
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Mud, Soil & Lime"
-tags: Construction Building Soil Lime
+tags: Random
 description: Construction using sustainable & eco-friendly ways
 ---
 Traditional construction techniques have stood the test of time, offering

@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Revamping India's Education System"
-tags: India Schools Education
+tags: India Education
 description: Addressing Key Concerns from the Ground Up
 ---
 

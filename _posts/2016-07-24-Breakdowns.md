@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: Bullet Breakdowns
-tags: Bullet
+tags: Travel
 description: The common Bullet Breakdowns and fixing them.
 ---
 

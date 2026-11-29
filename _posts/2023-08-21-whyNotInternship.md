@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Projects than internship"
-tags: engineering projects
+tags: Engineering
 description: Why Final Year Projects Matter More Than Internships in Engineering
 ---
 

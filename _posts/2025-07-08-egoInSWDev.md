@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Ego Is the Silent Bug in Your Codebase"
-tags: Software collaboration
+tags: Engineering
 description: When you rise above the self you see the system
 ---
 

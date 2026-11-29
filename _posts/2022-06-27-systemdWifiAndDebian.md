@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: Systemd, wifi and Debian
-tags:  Linux Wireless Debian
+tags: Linux
 description: About configuring WiFi on Debian GNU Linux
 ---
 

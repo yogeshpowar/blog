@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Organizing LSoM"
-tags:  Community Running LSoM
+tags: Community Running
 description: Learnings from organizing a LSoM Run
 ---
 

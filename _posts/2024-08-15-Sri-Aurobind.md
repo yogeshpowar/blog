@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Sri Aurobindo"
-tags: Sri Aurobindo
+tags: Aurobindo
 description: Sri Aurobindo
 ---
 

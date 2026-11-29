@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Role of technology in education shaping the future of Bharat"
-tags: Education technology talk
+tags: Education Tech
 description: Talk I delivered at The Apprentice Program
 ---
 

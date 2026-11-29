@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "From Character to Ownership"
-tags: Startup growth
+tags: Startup
 description: A foundation that builds impact
 ---
 

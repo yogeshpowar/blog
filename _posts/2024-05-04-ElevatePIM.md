@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Distributed model for Marathons"
-tags: Marathon Running Distributed Long-term
+tags: Running
 description: Growing the running community
 ---
 

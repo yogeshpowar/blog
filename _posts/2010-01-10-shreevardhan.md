@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: Pune Shreevardhan Pune
-tags: Bullet Travel
+tags: Travel
 description: Pune-Shreevardhan Bike trip
 ---
 

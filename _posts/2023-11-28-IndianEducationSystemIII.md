@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Redefining Education: Empowering Non-Government Schools"
-tags: India Schools Education
+tags: India Education
 description:  Along with the Role of passionate teachers and vigilant Parents
 ---
 

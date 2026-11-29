@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Understanding the Spectrum of Education in India"
-tags: India Schools Education
+tags: India Education
 description: What is Private Unaided Unrecognized School?
 ---
 

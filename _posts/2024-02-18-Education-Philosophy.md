@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Learn to learn"
-tags: Education Sri Swami
+tags: Education Aurobindo
 description: Core education philosophy
 ---
 

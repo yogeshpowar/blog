@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: Kohoj Fort Trek
-tags: Trek
+tags: Travel
 description: A trek that I organized for IITB CSE department
 ---
 

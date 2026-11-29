@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Barefoot TMM FM"
-tags: Marathon Barefoot Running
+tags: Running
 description: Running a Full Marathon barefoot
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Sandeep Waslekar"
-tags:  Personalities BookReview
+tags: Personalities BookReview
 description: Sandeep Waslekar and his book Ek Dishecha Shodh
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Extortion"
-tags: Random Commute
+tags: Random Travel
 description: On some random bike accident and local goons.
 ---
 

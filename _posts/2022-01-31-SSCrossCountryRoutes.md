@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "SSS CC Routes"
-tags:  SSS Running
+tags: Running
 description: Sainik School Satara Cross Country Routes
 ---
 

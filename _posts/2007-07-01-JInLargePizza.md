@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "J in a large Pizza"
-tags:  IITB Random
+tags: Education Random
 description: IIT hostel days pizza party.
 ---
 

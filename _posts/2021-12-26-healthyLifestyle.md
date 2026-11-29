@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: "Healthy Lifestyle - Level 1"
-tags: Food Health Lifestyle Running Fasting
+tags: Health Running
 description: One month lifestype upgrade plan
 ---
 
