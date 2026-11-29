@@ -415,3 +415,21 @@ ul.archive-list {
   font-size: 0.9em;
   margin-left: 2px;
 }
+
+// ASCII portrait on the About page: floats beside the text on wide screens.
+pre.ascii-portrait {
+  float: right;
+  margin: 0 0 16px 24px;
+  padding: 10px 12px;
+  font-size: 7px;
+  line-height: 1;
+  color: $ink;
+}
+
+@media screen and (max-width: 600px) {
+  pre.ascii-portrait {
+    float: none;
+    margin: 0 auto 24px;
+    width: max-content;
+  }
+}
