@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: Review- Roads And Bridges by Nadia Eghbal
-tags: OpenSource FreeSoftware BookReview
+tags: FreeSoftware BookReview
 description: Book review on Roads and Bridges - Unseen Labor behind our public digital infrastructure
 ---
 

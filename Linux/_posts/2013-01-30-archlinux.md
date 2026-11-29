@@ -1,7 +1,7 @@
 ---
 layout: posts
 title: Archlinux to save good old Ubuntu
-tags: GNU/Linux OS
+tags: GNU/Linux
 description: Notes on recovering Ubuntu using Archlinux
 ---
 
